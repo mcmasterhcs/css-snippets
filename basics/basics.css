@@ -1,3 +1,13 @@
+/* Code to make responsive embeds better. */
+/* To use: surround an embed like so:
+
+<div class="responsive-embed responsive-embed-16x9">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Exg97Nypo58?si=Jx2djOGjzjaM-xSh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+**Note**: Height and width can be left in the embed code as the div will override it.
+*/
+
 .responsive-embed {
   position: relative;
   width: 100%;
@@ -23,3 +33,8 @@
   aspect-ratio: 5 / 6;
 }
 
+/* Adds top spacing to jump links so they look better. Example is here: https://jsfiddle.net/hcscomms/d3wytena/ */
+
+h2[id], h3[id], h4[id] {
+    scroll-margin-top: 1em;
+}
