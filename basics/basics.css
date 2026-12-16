@@ -35,6 +35,6 @@
 
 /* Adds top spacing to jump links so they look better. Example is here: https://jsfiddle.net/hcscomms/d3wytena/ */
 
-h2[id], h3[id], h4[id] {
+h2[id], h3[id], h4[id], h2 a[id], h3 a[id], h4 a[id]{
     scroll-margin-top: 1em;
 }
