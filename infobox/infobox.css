@@ -68,7 +68,8 @@
 .goldbox td,
 .maroonbox th,
 .maroonbox td {
-  padding: 10px 12px;
+  padding-top: 0.25em;
+  padding-bottom: 0.25em;
   text-align: left;
   border-bottom: 1px solid #ddd;
 }
