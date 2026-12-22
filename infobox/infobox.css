@@ -92,6 +92,14 @@
   margin-bottom: 0;
 }
 
+.goldbox,
+.maroonbox,
+.goldbox-text,
+.maroonbox-text {
+  box-sizing: border-box;
+}
+
+
 /* Mobile adjustments */
 
 @media (max-width: 600px) {
@@ -101,5 +109,12 @@
   .maroonbox td {
     padding: 8px;
     font-size: 0.9em;
+  }
+}
+
+@media (max-width: 600px) {
+  .goldbox-text,
+  .maroonbox-text {
+    padding: 1em;
   }
 }
