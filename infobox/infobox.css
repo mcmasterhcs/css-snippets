@@ -99,6 +99,10 @@
   box-sizing: border-box;
 }
 
+.goldbox,
+.maroonbox {
+  margin-bottom: 2rem;
+}
 
 /* Mobile adjustments */
 
