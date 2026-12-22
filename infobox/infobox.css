@@ -55,3 +55,51 @@
   border-right: 1px #eee solid;
   border-bottom: 1px #eee solid;
 }
+
+/* Table styling for all tables within goldbox */
+
+.goldbox table, .maroonbox table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+}
+
+.goldbox th,
+.goldbox td,
+.maroonbox th,
+.maroonbox td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.goldbox th, .maroonbox th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+.goldbox tbody tr:last-child td, .maroonbox tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.goldbox-text > :first-child,
+.maroonbox-text > :first-child {
+  margin-top: 0;
+}
+
+.goldbox-text > :last-child,
+.maroonbox-text > :last-child {
+  margin-bottom: 0;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+  .goldbox th,
+  .goldbox td,
+  .maroonbox th, 
+  .maroonbox td {
+    padding: 8px;
+    font-size: 0.9em;
+  }
+}
